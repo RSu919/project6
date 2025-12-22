@@ -104,7 +104,7 @@
           <div class="grid-two">
             <div class="col-stack">
               <div>
-                <label for="anxietyScore">(1) 請填入緊張不安程度分數（0–4）</label>
+                <label for="anxietyScore">(1) 請填入緊張不安困擾程度（0–4）</label>
                 <input id="anxietyScore" name="anxietyScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
                 <div class="hint">（0：無困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
               </div>
@@ -159,32 +159,50 @@
           <div class="grid-two">
             <div class="col-stack">
               <div>
-                <label for="angerScore">(1) 請填入衝動易怒程度分數（0–4）</label>
+                <label for="angerScore">(1) 請填入衝動易怒困擾程度（0–4）</label>
                 <input id="angerScore" name="angerScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
-                <div class="hint">（0：無情緒困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
+                <div class="hint">（0：無困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
               </div>
               <div id="anger-q2" style="display:none;">
-                <label for="angerImpact">(2) 這一週因衝動易怒導致你的困擾為何？</label>
-                <textarea id="angerImpact" name="angerImpact" placeholder="請描述"></textarea>
+                <label for="angerImpact">(2) 這一週因衝動易怒導致你的困擾為何？（不限字數，自由分享）</label>
+                <textarea id="angerImpact" name="angerImpact" placeholder="請描述：例如白天注意力降低、影響人際關係、影響工作效率等"></textarea>
               </div>
             </div>
             <div>
-              <label for="angerSelfImprove">(3) 自我改善之道（請反思如何改善衝動易怒）</label>
-              <textarea id="angerSelfImprove" name="angerSelfImprove" placeholder="請輸入你的想法"></textarea>
+              <label for="angerSelfImprove">(3) 自我改善之道（請反思如何改善衝動易怒；不限字數，自由分享）</label>
+              <textarea id="angerSelfImprove" name="angerSelfImprove" placeholder="例如：走出戶外曬太陽、找人說說話、聽喜歡的音樂..."></textarea>
             </div>
           </div>
           <div style="margin-top:14px;">
             <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
             <div class="checkboxes" data-required="true">
-              <label><input type="checkbox" name="tips" value="mindful-breath">每日抽空練習至少一次正念呼吸，增加專注力及正向情緒</label>
-              <label><input type="checkbox" name="tips" value="deep-breathing-break">面對緊張情境，深呼吸 5–10 下、暫遠離現場</label>
-              <label><input type="checkbox" name="tips" value="counseling">欲了解來源與因應方式，可尋求心理專業諮商</label>
-              <label><input type="checkbox" name="tips" value="med-nonmed">藥物與非藥物處置可搭配，必要時尋求醫療諮詢</label>
-              <label><input type="checkbox" name="tips" value="social-support-anger">衝動易怒時尋求親友支持；問題仍存請尋求醫療</label>
+              <label><input type="checkbox" name="tips" value="anger01">先停再動（停—看—想）：情緒上來時，刻意停 5–10 秒，觀察身體與想法，避免立刻反應。</label>
+              <label><input type="checkbox" name="tips" value="anger02">練習呼吸降火法：使用慢速深呼吸（吸 4 秒、吐 6 秒）或腹式呼吸，幫助身體從「戰或逃」狀態降溫。</label>
+              <label><input type="checkbox" name="tips" value="anger03">辨識怒氣觸發點：回顧哪些人、事、情境最容易引發怒氣，提升自我覺察與預警能力。</label>
+              <label><input type="checkbox" name="tips" value="anger04">調整自動化想法：留意「被冒犯」「不被尊重」「一定要馬上回應」等想法，嘗試用較彈性的角度重新解讀。</label>
+              <label><input type="checkbox" name="tips" value="anger05">暫時離開高衝突情境：當情緒升高時，短暫離開現場或轉移注意力，避免衝動行為升級。</label>
+              <label><input type="checkbox" name="tips" value="anger06">透過身體活動釋放能量：快走、伸展、運動或簡單勞動，協助消耗累積的生理張力。</label>
+              <label><input type="checkbox" name="tips" value="anger07">練習非衝動表達情緒：用「我感到……因為……」的方式表達不滿，減少指責與對立。</label>
+              <label><input type="checkbox" name="tips" value="anger08">建立日常放鬆習慣：規律睡眠、運動、正念或身心練習，有助於降低整體易怒基準線。</label>
+              <label><input type="checkbox" name="tips" value="anger09">學習情緒調節技巧：透過心理教育或自我練習，增進對情緒變化的掌控感。</label>
+              <label><input type="checkbox" name="tips" value="anger10">必要時尋求專業協助：若衝動或怒氣已影響人際或工作功能，可考慮心理諮商或身心專業評估。</label>
             </div>
           </div>
         </form>
-        <div class="links"><h3>(5) 參考資源連結</h3><p>（可補入）</p></div>
+        <div class="links" aria-labelledby="res-title-3">
+          <h3 id="res-title-3">(5) 參考資源連結</h3>
+          <ul>
+            <li>財團法人精神健康基金會（腦力紅綠燈：精神健康指數評量表、心身壓力反應量表） → <a href="https://www.brainlohas.org/scale/" target="_blank" rel="noopener">https://www.brainlohas.org/scale/</a></li>
+            <li>臺北榮民總醫院（護理指導：憤怒情緒之處理） → <a href="https://ihealth.vghtpe.gov.tw/media/812" target="_blank" rel="noopener">https://ihealth.vghtpe.gov.tw/media/812</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心課程：做自己情緒的主人─憤怒來了，怎麼辦） → <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/1231/121" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/1231/121</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心課程：做自己情緒的主人—化解憤怒有方法(上)） → <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/756/121" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/756/121</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心課程：做自己情緒的主人—化解憤怒有方法(下)）→ <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/763/121" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/763/121</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心專欄：10個處理憤怒情緒的技巧（上）-憤怒的暫停與自我瞭解契機） → <a href="https://wellbeing.mohw.gov.tw/nor/pstunt/1/3016" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/pstunt/1/3016</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心專欄：10個處理憤怒情緒的技巧（下）-憤怒的暫停與自我瞭解契機） → <a href="https://wellbeing.mohw.gov.tw/nor/pstunt/1/3017" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/pstunt/1/3017</a></li>
+            <li>社團法人台灣自殺防治學會：放鬆DIY→ <a href="https://www.tsos.org.tw/web/page/relaxdiy" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/relaxdiy</a></li>
+            <li>財團法人精神健康基金會：【精健道小學堂】ep 01定靜輕鬆解壓→ <a href="https://youtu.be/bZMxUXdEPG0?si=eSOzRiVGyZ_BtQ8E" target="_blank" rel="noopener">https://youtu.be/bZMxUXdEPG0?si=eSOzRiVGyZ_BtQ8E</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -463,3 +481,4 @@
   </script>
 </body>
 </html>
+
