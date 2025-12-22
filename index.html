@@ -106,30 +106,48 @@
               <div>
                 <label for="anxietyScore">(1) 請填入緊張不安程度分數（0–4）</label>
                 <input id="anxietyScore" name="anxietyScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
-                <div class="hint">（0：無情緒困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
+                <div class="hint">（0：無困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
               </div>
               <div id="anxiety-q2" style="display:none;">
                 <label for="anxietyImpact">(2) 這一週因緊張不安導致你的困擾為何？</label>
-                <textarea id="anxietyImpact" name="anxietyImpact" placeholder="請描述"></textarea>
+                <textarea id="anxietyImpact" name="anxietyImpact" placeholder="請描述：例如白天注意力降低、情緒波動、工作效率受影響等"></textarea>
               </div>
             </div>
             <div>
-              <label for="anxietySelfImprove">(3) 自我改善之道（請反思如何改善緊張不安）</label>
-              <textarea id="anxietySelfImprove" name="anxietySelfImprove" placeholder="請輸入你的想法"></textarea>
+              <label for="anxietySelfImprove">(3) 自我改善之道（請反思如何改善緊張不安；不限字數，自由分享）</label>
+              <textarea id="anxietySelfImprove" name="anxietySelfImprove" placeholder="例如：走出戶外曬太陽、找人說說話、做一件簡單且容易完成的小事、聽喜歡的音樂..."></textarea>
             </div>
           </div>
           <div style="margin-top:14px;">
             <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
             <div class="checkboxes" data-required="true">
-              <label><input type="checkbox" name="tips" value="mindful-breath">每日抽空練習至少一次正念呼吸，增加專注力及正向情緒</label>
-              <label><input type="checkbox" name="tips" value="deep-breathing-break">面對緊張情境，深呼吸 5–10 下、暫遠離現場</label>
-              <label><input type="checkbox" name="tips" value="counseling">欲了解來源與因應方式，可尋求心理專業諮商</label>
-              <label><input type="checkbox" name="tips" value="med-nonmed">藥物與非藥物處置可搭配，必要時尋求醫療諮詢</label>
-              <label><input type="checkbox" name="tips" value="social-support">尋求親友心理支持；問題仍存請尋求醫療諮詢</label>
+              <label><input type="checkbox" name="tips" value="anxiety01">練習專注呼吸與放鬆功法：每日進行腹式呼吸或漸進式肌肉放鬆，穩定情緒、降低身體緊繃。</label>
+              <label><input type="checkbox" name="tips" value="anxiety02">使用正念心法：透過正念冥想、身體掃描或正念瑜伽，練習把注意力帶回當下，減少胡思亂想。</label>
+              <label><input type="checkbox" name="tips" value="anxiety03">挑戰焦慮念頭：觀察、辨識並重新修正「災難化」或過度擔心的想法，培養更穩定的心境。</label>
+              <label><input type="checkbox" name="tips" value="anxiety04">逐步面對讓你緊張的情境：在安全狀態下慢慢接觸害怕的事物，減少逃避、建立自信。</label>
+              <label><input type="checkbox" name="tips" value="anxiety05">動功強身：每週固定進行有氧運動或重量訓練，協助釋放壓力、提升抗焦慮能力。</label>
+              <label><input type="checkbox" name="tips" value="anxiety06">親近自然、五感放鬆：散步、接觸植物、聽音樂等感官刺激，可有效舒緩緊張。</label>
+              <label><input type="checkbox" name="tips" value="anxiety07">嘗試身心練習：太極、氣功或瑜伽等身心法門有助於調整呼吸與情緒。</label>
+              <label><input type="checkbox" name="tips" value="anxiety08">練習正向看待壓力：重新詮釋壓力，把它視為推動自己的力量，而非負擔。</label>
+              <label><input type="checkbox" name="tips" value="anxiety09">使用簡易心理教育或數位工具：利用線上模組或 AI 助手來理解焦慮、練習技巧。</label>
+              <label><input type="checkbox" name="tips" value="anxiety10">必要時尋求專業協助：若憂慮難以自行調整，可諮詢心理師或身心科專業。</label>
             </div>
           </div>
         </form>
-        <div class="links"><h3>(5) 參考資源連結</h3><p>（可補入）</p></div>
+        <div class="links" aria-labelledby="res-title-2">
+          <h3 id="res-title-2">(5) 參考資源連結</h3>
+          <ul>
+            <li>社團法人台灣自殺防治學會：心情溫度計(BSRS-5) → <a href="https://www.tsos.org.tw/web/page/bsrs" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/bsrs</a></li>
+            <li>財團法人精神健康基金會（腦力紅綠燈：精神健康指數評量表、心身壓力反應量表） → <a href="https://www.brainlohas.org/scale/" target="_blank" rel="noopener">https://www.brainlohas.org/scale/</a></li>
+            <li>衛生福利部：心快活心理健康學習平台（心課程：做自己情緒的主人─害怕） → <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/1234/121" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/1234/121</a></li>
+            <li>國立臺灣大學醫學院附設醫院：專題報導（太容易緊張？還是廣泛性焦慮症？） → <a href="https://epaper.ntuh.gov.tw/health/201310/project_1.html" target="_blank" rel="noopener">https://epaper.ntuh.gov.tw/health/201310/project_1.html</a></li>
+            <li>臺北榮民總醫院（護理指導：恐慌症之照護）→ <a href="https://ihealth.vghtpe.gov.tw/media/859" target="_blank" rel="noopener"> https://ihealth.vghtpe.gov.tw/media/859</a></li>
+            <li>社團法人臺灣憂鬱症防治協會：協會通訊（探討焦慮自我管理的目標與妙方） → <a href="https://www.depression.org.tw/communication/info.asp?/148.html" target="_blank" rel="noopener">https://www.depression.org.tw/communication/info.asp?/148.html</a></li>
+            <li>社團法人中華民國生活調適愛心會：醫學園地（專題文章：運用生活調適的50撇步 ─自助以度過憂鬱焦慮的難過） → <a href="https://ilife.org.tw/運用生活調適的50撇步-─自助以度過憂鬱焦慮的難" target="_blank" rel="noopener">https://ilife.org.tw/%e9%81%8b%e7%94%a8%e7%94%9f%e6%b4%bb%e8%aa%bf%e9%81%a9%e7%9a%8450%e6%92%87%e6%ad%a5-%e2%94%80%e8%87%aa%e5%8a%a9%e4%bb%a5%e5%ba%a6%e9%81%8e%e6%86%82%e9%ac%b1%e7%84%a6%e6%85%ae%e7%9a%84%e9%9b%a3/</a></li>
+            <li>社團法人台灣自殺防治學會：放鬆DIY→ <a href="https://www.tsos.org.tw/web/page/relaxdiy" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/relaxdiy</a></li>
+            <li>財團法人精神健康基金會：【精健道小學堂】ep 01定靜輕鬆解壓→ <a href="https://youtu.be/bZMxUXdEPG0?si=eSOzRiVGyZ_BtQ8E" target="_blank" rel="noopener">https://youtu.be/bZMxUXdEPG0?si=eSOzRiVGyZ_BtQ8E</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
