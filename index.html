@@ -206,42 +206,54 @@
       </div>
     </section>
 
-    <!-- ===== 區塊 4：心情憂鬱 ===== -->
-    <section class="section" aria-labelledby="sec4-title">
-      <header><h2 id="sec4-title">第四區塊：心情憂鬱</h2></header>
-      <div class="body">
-        <form class="hv-form" id="form-depress" data-prefix="depress" novalidate>
-          <div class="grid-two">
-            <div class="col-stack">
-              <div>
-                <label for="depressScore">(1) 請填入心情憂鬱程度分數（0–4）</label>
-                <input id="depressScore" name="depressScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
-                <div class="hint">（0：無情緒困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
-              </div>
-              <div id="depress-q2" style="display:none;">
-                <label for="depressImpact">(2) 這一週因心情憂鬱導致你的困擾為何？</label>
-                <textarea id="depressImpact" name="depressImpact" placeholder="請描述"></textarea>
-              </div>
-            </div>
-            <div>
-              <label for="depressSelfImprove">(3) 自我改善之道（請反思如何改善心情憂鬱）</label>
-              <textarea id="depressSelfImprove" name="depressSelfImprove" placeholder="請輸入你的想法"></textarea>
-            </div>
+<!-- ===== 區塊 4：心情憂鬱 ===== -->
+<section class="section" aria-labelledby="sec4-title">
+  <header><h2 id="sec4-title">第四區塊：心情憂鬱</h2></header>
+  <div class="body">
+    <form class="hv-form" id="form-depress" data-prefix="depress" novalidate>
+      <div class="grid-two">
+        <div class="col-stack">
+          <div>
+            <label for="depressScore">(1) 請填入心情憂鬱程度分數（0–4）</label>
+            <input id="depressScore" name="depressScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
+            <div class="hint">（0：無困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
           </div>
-          <div style="margin-top:14px;">
-            <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
-            <div class="checkboxes" data-required="true">
-              <label><input type="checkbox" name="tips" value="mindful-breath">每日抽空練習至少一次正念呼吸，增加專注力及正向情緒</label>
-              <label><input type="checkbox" name="tips" value="deep-breathing-break">面對緊張情境，深呼吸 5–10 下、暫遠離現場</label>
-              <label><input type="checkbox" name="tips" value="counseling">欲了解來源與因應方式，可尋求心理專業諮商</label>
-              <label><input type="checkbox" name="tips" value="med-nonmed">藥物與非藥物處置可搭配，必要時尋求醫療諮詢</label>
-              <label><input type="checkbox" name="tips" value="social-support-depress">心情憂鬱時尋求親友支持；問題仍存請尋求醫療</label>
-            </div>
+          <div id="depress-q2" style="display:none;">
+            <label for="depressImpact">(2) 這一週因心情憂鬱導致你的困擾為何？（不限字數，自由分享）</label>
+            <textarea id="depressImpact" name="depressImpact" placeholder="請描述：例如白天注意力降低、情緒波動、工作效率受影響等"></textarea>
           </div>
-        </form>
-        <div class="links"><h3>(5) 參考資源連結</h3><p>（可補入）</p></div>
+        </div>
+        <div>
+          <label for="depressSelfImprove">(3) 自我改善之道（請反思如何改善心情憂鬱；不限字數，自由分享）</label>
+          <textarea id="depressSelfImprove" name="depressSelfImprove" placeholder="例如：走出戶外曬太陽、找人說說話、做一件簡單且容易完成的小事、聽喜歡的音樂..."></textarea>
+        </div>
       </div>
-    </section>
+      <div style="margin-top:14px;">
+        <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
+        <div class="checkboxes" data-required="true">
+          <label><input type="checkbox" name="tips" value="depress01">嘗試「行為活化」(Behavioral Activation)：憂鬱會讓人不想動，但「不動」會使心情更糟。試著設定極小的目標（如：只洗一個杯子、散步 5 分鐘），完成後的成就感有助於大腦分泌多巴胺。</label>
+          <label><input type="checkbox" name="tips" value="depress02">增加日照時間：每天至少曬 15-30 分鐘的太陽，陽光能調節血清素（情緒穩定劑）與褪黑激素（睡眠激素）的分泌，對抗生理性憂鬱。</label>
+          <label><input type="checkbox" name="tips" value="depress03">打破孤立狀態：雖然可能不想見人，但試著撥電話給一位信任的朋友或家人，不需要解決問題，只要保持與人的連結即可。</label>
+          <label><input type="checkbox" name="tips" value="depress04">建立規律的睡眠與飲食：憂鬱常伴隨失眠或厭食/暴食，維持固定的生理時鐘能提供大腦穩定的運作基礎。</label>
+          <label><input type="checkbox" name="tips" value="depress05">情緒低落持續 &gt;2 週或出現無望感：若憂鬱情緒已影響工作、生活，或出現「覺得人生沒意義」的念頭，請務必尋求身心科或心理諮商協助。</label>
+        </div>
+      </div>
+    </form>
+
+    <div class="links" aria-labelledby="res-title-4">
+      <h3 id="res-title-4">(5) 參考資源連結</h3>
+      <ul>
+        <li>社團法人台灣自殺防治學會：心情溫度計(BSRS-5) → <a href="https://www.tsos.org.tw/web/page/bsrs" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/bsrs</a></li>
+        <li>社團法人臺灣憂鬱症防治協會：病人健康問卷(PHQ-9)→ <a href="https://www.depression.org.tw/detection/index_04.asp" target="_blank" rel="noopener">https://www.depression.org.tw/detection/index_04.asp</a></li>
+        <li>BrainLOHAS_財團法人精神健康基金會（精神逆轉勝EP4.如何有效逆轉憂鬱症負向情緒? ）→ <a href="https://youtu.be/See90Ef4t8c?si=IfIUA8bG8xRGNIR6" target="_blank" rel="noopener">https://youtu.be/See90Ef4t8c?si=IfIUA8bG8xRGNIR6</a></li>
+        <li>財團法人精神健康基金會：精神逆轉勝EP4.如何有效逆轉憂鬱症負向情緒? → <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/756/121" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/756/121</a></li>
+        <li>社團法人臺灣憂鬱症防治協會：EQ殺手 — 認識憂鬱→ <a href="https://www.depression.org.tw/knowledge/info.asp?/64.html" target="_blank" rel="noopener">https://www.depression.org.tw/knowledge/info.asp?/64.html</a></li>
+        <li>社團法人臺灣憂鬱症防治協會：憂鬱、身體症狀與頭痛 → <a href="https://www.depression.org.tw/knowledge/info.asp?/53.html" target="_blank" rel="noopener">https://www.depression.org.tw/knowledge/info.asp?/53.html</a></li>
+        <li>社團法人台灣自殺防治學會：放鬆DIY → <a href="https://www.tsos.org.tw/web/page/relaxdiy" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/relaxdiy</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
     <!-- ===== 區塊 5：自卑感受 ===== -->
     <section class="section" aria-labelledby="sec5-title">
@@ -256,30 +268,41 @@
                 <div class="hint">（0：無情緒困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
               </div>
               <div id="inferior-q2" style="display:none;">
-                <label for="inferiorImpact">(2) 這一週因自卑感受導致你的困擾為何？</label>
-                <textarea id="inferiorImpact" name="inferiorImpact" placeholder="請描述"></textarea>
+                <label for="inferiorImpact">(2) 這一週因自卑感受導致你的困擾為何？（不限字數，自由分享）</label>
+                <textarea id="inferiorImpact" name="inferiorImpact" placeholder="請描述：例如白天注意力降低、情緒波動、工作效率受影響等"></textarea>
               </div>
             </div>
             <div>
-              <label for="inferiorSelfImprove">(3) 自我改善之道（請反思如何改善自卑感受）</label>
-              <textarea id="inferiorSelfImprove" name="inferiorSelfImprove" placeholder="請輸入你的想法"></textarea>
+              <label for="inferiorSelfImprove">(3) 自我改善之道（請反思如何提升自我價值；不限字數，自由分享）</label>
+              <textarea id="inferiorSelfImprove" name="inferiorSelfImprove" placeholder="例如：練習對自己說好話、寫下三個自己的優點、減少滑社群媒體的時間、原諒自己犯的小錯..."></textarea>
             </div>
           </div>
           <div style="margin-top:14px;">
             <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
             <div class="checkboxes" data-required="true">
-              <label><input type="checkbox" name="tips" value="mindful-breath">每日抽空練習至少一次正念呼吸，增加專注力及正向情緒</label>
-              <label><input type="checkbox" name="tips" value="deep-breathing-break">面對緊張情境，深呼吸 5–10 下、暫遠離現場</label>
-              <label><input type="checkbox" name="tips" value="counseling">欲了解來源與因應方式，可尋求心理專業諮商</label>
-              <label><input type="checkbox" name="tips" value="med-nonmed">藥物與非藥物處置可搭配，必要時尋求醫療諮詢</label>
-              <label><input type="checkbox" name="tips" value="social-support-inferior">自卑感受時尋求親友支持；問題仍存請尋求醫療</label>
+              <label><input type="checkbox" name="tips" value="inferior01">練習「自我慈悲」(Self-Compassion)：想像如果你的好朋友遭遇挫折，你會怎麼安慰他？請用同樣溫柔、不批判的方式跟自己對話，而非嚴厲斥責自己。</label>
+              <label><input type="checkbox" name="tips" value="inferior02">辨識並反駁「內在批評者」：當腦中出現「我好爛」、「我不如人」的聲音時，試著把它當成一個觀點而非事實，並練習反問：「有什麼證據證明我很爛？我有做好的時候嗎？」</label>
+              <label><input type="checkbox" name="tips" value="inferior03">建立「微成就清單」：自卑感常源於只關注大失敗。每天記錄 3 件做到的小事（如準時起床、完成一份報告），透過累積具體證據來重建自信。</label>
+              <label><input type="checkbox" name="tips" value="inferior04">減少社群媒體的「向上比較」：社群媒體呈現的往往是他人最光鮮亮麗的片面。若滑手機讓你覺得自己很糟，請限制使用時間或暫時取消追蹤會引發焦慮的帳號。</label>
+              <label><input type="checkbox" name="tips" value="inferior05">自我價值議題諮商：若自卑感源於原生家庭或長期創傷，導致嚴重影響人際與工作，建議尋求專業心理諮商進行深層探索。</label>
             </div>
           </div>
-        </form>
-        <div class="links"><h3>(5) 參考資源連結</h3><p>（可補入）</p></div>
-      </div>
-    </section>
+</form>
 
+<div class="links" aria-labelledby="res-title-5">
+  <h3 id="res-title-5">(5) 參考資源連結</h3>
+  <ul>
+    <li>財團法人精神健康基金會：【精健道小學堂】ep 14 我和我的腦的個性?！精健道第六道：自我覺知，善用壓力－在生命地圖中找到座標，發揮長才，達到自我實現 → <a href="https://youtu.be/mKHF2bvrdWw?si=PDKoTZXXdRC18ZFc" target="_blank" rel="noopener">https://youtu.be/mKHF2bvrdWw?si=PDKoTZXXdRC18ZFc</a></li>
+    <li>財團法人精神健康基金會：【精健道小學堂】ep 17 道理我都懂，但該怎麼做？精健道第八道：換一個角度看人生→ <a href="https://youtu.be/44jUcXVNy2E?si=pahEVKuOtGHEGh1C" target="_blank" rel="noopener">https://youtu.be/44jUcXVNy2E?si=pahEVKuOtGHEGh1C</a></li>
+    <li>董氏基金會：5招簡單的方法幫助你增強自信!→ <a href="https://www.etmh.org/Services/show_more?id=fcb7d33ac15c4dd089c0793644685e50" target="_blank" rel="noopener">https://www.etmh.org/Services/show_more?id=fcb7d33ac15c4dd089c0793644685e50</a></li>
+    <li>衛生福利部：心快活心理健康學習平台（心專欄：提升自信三妙招）→ <a href="https://wellbeing.mohw.gov.tw/nor/pstunt/2/3137" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/pstunt/2/3137</a></li>
+    <li>衛生福利部：心快活心理健康學習平台（心課程：找到自己的價值，一定要走出安適嗎？）→ <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/1602/135" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/1602/135</a></li>
+    <li>衛生福利部：心快活心理健康學習平台（心課程：自我效能感）→ <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/1549/129" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/1549/129</a></li>
+    <li>衛生福利部：心快活心理健康學習平台（心課程：如何了解自我、平衡自我並發揮優點以達成目標）→ <a href="https://wellbeing.mohw.gov.tw/nor/elearn/8/1592/133" target="_blank" rel="noopener">https://wellbeing.mohw.gov.tw/nor/elearn/8/1592/133</a></li>
+  </ul>
+</div>
+</div>
+</section>
     <!-- ===== 區塊 6：自殺意念 ===== -->
     <section class="section" aria-labelledby="sec6-title">
       <header><h2 id="sec6-title">第六區塊：自殺意念</h2></header>
@@ -288,32 +311,43 @@
           <div class="grid-two">
             <div class="col-stack">
               <div>
-                <label for="suicideScore">(1) 請填入自殺意念程度分數（0–4）</label>
+                <label for="suicideScore">(1) 請填入負面或輕生念頭困擾程度分數（0–4）</label>
                 <input id="suicideScore" name="suicideScore" type="number" inputmode="numeric" min="0" max="4" placeholder="0～4" required />
-                <div class="hint">（0：無情緒困擾；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（如 ≥1，請繼續填寫第 2 題。）</div>
+                <div class="hint">（0：無此念頭；1：輕度；2：中度；3：厲害；4：非常厲害）<br>（ 注意：若分數 ≥1，請務必閱讀下方資訊，並建議立即尋求協助。）</div>
               </div>
               <div id="suicide-q2" style="display:none;">
-                <label for="suicideImpact">(2) 這一週因自殺意念導致你的困擾為何？</label>
-                <textarea id="suicideImpact" name="suicideImpact" placeholder="請描述"></textarea>
+                <label for="suicideImpact">(2) 這一週因自殺意念導致你的困擾為何？（不限字數，自由分享）</label>
+                <textarea id="suicideImpact" name="suicideImpact" placeholder="請描述：例如白天注意力降低、情緒波動、工作效率受影響等"></textarea>
               </div>
             </div>
             <div>
-              <label for="suicideSelfImprove">(3) 自我改善之道（請反思如何改善自殺意念）</label>
-              <textarea id="suicideSelfImprove" name="suicideSelfImprove" placeholder="請輸入你的想法"></textarea>
+              <label for="suicideSelfImprove">(3) 自我保護之道（請反思如何讓自己此刻保持安全；不限字數，自由分享）</label>
+              <textarea id="suicideSelfImprove" name="suicideSelfImprove" placeholder="例如：承諾自己在接下來 24 小時內不做任何傷害自己的事、打電話給一位朋友、立刻離開獨處的房間..."></textarea>
             </div>
           </div>
           <div style="margin-top:14px;">
-            <label>(4) 想不到如何改善嗎？以下提供一些武功祕笈（請複選與必填）</label>
+            <label>(4) 處於情緒海嘯時怎麼辦？以下是危機急救包（請複選與必填）</label>
             <div class="checkboxes" data-required="true">
-              <label><input type="checkbox" name="tips" value="mindful-breath">每日抽空練習至少一次正念呼吸，增加專注力及正向情緒</label>
-              <label><input type="checkbox" name="tips" value="deep-breathing-break">面對緊張情境，深呼吸 5–10 下、暫遠離現場</label>
-              <label><input type="checkbox" name="tips" value="counseling">欲了解來源與因應方式，可尋求心理專業諮商</label>
-              <label><input type="checkbox" name="tips" value="med-nonmed">藥物與非藥物處置可搭配，必要時尋求醫療諮詢</label>
-              <label><input type="checkbox" name="tips" value="social-support-suicide">自殺意念時尋求親友支持；問題仍存請尋求醫療</label>
+              <label><input type="checkbox" name="tips" value="suicide01">移除危險物品（環境控制）：請立刻將身邊可能傷害自己的工具（如刀剪、藥物）收起來、鎖上或交給他人保管，增加取得的困難度。</label>
+              <label><input type="checkbox" name="tips" value="suicide02">執行「緩讀策略」：自殺意念通常像海浪，最高峰只會持續短暫時間。請告訴自己：「我可以再等 1 天（或 1 小時）才做決定。」給大腦一點時間降溫。</label>
+              <label><input type="checkbox" name="tips" value="suicide03">冷水刺激（TIPP技巧）：用冷水洗臉，或握住冰塊。強烈的冷刺激會啟動「潛水反射」，強制讓心跳變慢，快速降低過度激發的生理焦慮。</label>
+              <label><input type="checkbox" name="tips" value="suicide04">前往有人群的地方：離開封閉或獨處的空間，去超商、公園或客廳，讓「他人的存在」成為保護因子。</label>
+              <label><input type="checkbox" name="tips" value="suicide05">啟動求救連結：這時候不要獨自承受，請撥打下方的專線，或告訴身邊的人「我現在感覺很糟，需要陪伴」。</label>
             </div>
           </div>
         </form>
-        <div class="links"><h3>(5) 參考資源連結</h3><p>（可補入）</p></div>
+         <div class="links" aria-labelledby="res-title-6">
+          <h3 id="res-title-6">(5) 參考資源連結</h3>
+          <ul>
+            <li>社團法人台灣自殺防治學會：心情溫度計(BSRS-5) → <a href="https://www.tsos.org.tw/web/page/bsrs" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/bsrs</a></li>
+            <li>衛生福利部1925安心專線（電話撥號1925，政府免付費24小時專線）→ <a href="https://www.youtube.com/watch?v=BcfCRHSTJ7U" target="_blank" rel="noopener">https://www.youtube.com/watch?v=BcfCRHSTJ7U</a></li>
+            <li>生命線協會1995協助專線（電話撥號1995，民間團體免付費24小時專線）→ <a href="https://www.life1995.org.tw/?aid=2&iid=2" target="_blank" rel="noopener">https://www.life1995.org.tw/?aid=2&iid=2</a></li>
+            <li>財團法人張老師基金會1980專線（電話撥號1980，民間團體電話輔導服務）→ <a href="https://www.1980.org.tw/service_item_show.php?service_item_id=1" target="_blank" rel="noopener">https://www.1980.org.tw/service_item_show.php?service_item_id=1</a></li>
+            <li>衛生福利部心理健康司 (自殺防治系列手冊) → <a href="https://dep.mohw.gov.tw/domhaoh/cp-4903-54125-107.html" target="_blank" rel="noopener">https://dep.mohw.gov.tw/domhaoh/cp-4903-54125-107.html</a></li>
+            <li>社團法人台灣自殺防治學會：放鬆DIY→ <a href="https://www.tsos.org.tw/web/page/relaxdiy" target="_blank" rel="noopener">https://www.tsos.org.tw/web/page/relaxdiy</a></li>
+            <li>自殺防治e學院：自我傷害防治→ <a href="https://youtu.be/WBnClMSuhKg?si=cmyi9qAMSVKC0rr5" target="_blank" rel="noopener">https://youtu.be/WBnClMSuhKg?si=cmyi9qAMSVKC0rr5</a></li>
+         </ul>
+        </div>
       </div>
     </section>
 
@@ -481,4 +515,5 @@
   </script>
 </body>
 </html>
+
 
